@@ -1,0 +1,7 @@
+# Subdomínio próprio: este arquivo vai na raiz dele.
+Options -Indexes
+RewriteEngine On
+RewriteRule ^(\.git|router\.php|LEIAME\.txt) - [F]
+RewriteRule ^$ /leitura-biblica [R=302,L]
+RewriteRule ^leitura-biblica/?$ leitura-biblica.html [L]
+RewriteRule ^leitura-biblica/como-instalar/?$ como-instalar.html [L]

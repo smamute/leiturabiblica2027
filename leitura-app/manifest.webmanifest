@@ -1,0 +1,20 @@
+{
+    "id": "../leitura-biblica",
+    "name": "Leitura Bíblica - Bússola Teológica",
+    "short_name": "Leitura Bíblica",
+    "description": "Plano de leitura da Bíblia em um ano da Bússola Teológica.",
+    "lang": "pt-BR",
+    "start_url": "../leitura-biblica",
+    "scope": "../leitura-biblica",
+    "display": "standalone",
+    "background_color": "#f6f2ed",
+    "theme_color": "#f6f2ed",
+    "icons": [
+        {
+            "src": "https://bussolateologica.com.br/wp-content/uploads/2026/09/logo-clara-1.png",
+            "sizes": "720x720",
+            "type": "image/png",
+            "purpose": "any"
+        }
+    ]
+}

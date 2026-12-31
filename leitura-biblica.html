@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <title>Leitura Bíblica 2027 | Bússola Teológica</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="description" content="Leia a Bíblia toda em 2027 com o plano da Bússola Teológica: três textos por dia.">
+    <meta name="theme-color" content="#f6f2ed" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#1a0902" media="(prefers-color-scheme: dark)">
+    <meta name="apple-mobile-web-app-title" content="Leitura Bíblica">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:title" content="Leitura Bíblica 2027 | Bússola Teológica">
+    <meta property="og:description" content="Leia a Bíblia toda em 2027 com o plano da Bússola Teológica: três textos por dia.">
+    <link rel="manifest" href="/leitura-app/manifest.webmanifest">
+    <link rel="preload" href="/leitura-app/fontes/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="icon" href="https://bussolateologica.com.br/wp-content/uploads/2026/09/logo-laranja-1-150x150.jpg">
+    <link rel="apple-touch-icon" href="https://bussolateologica.com.br/wp-content/uploads/2026/09/logo-laranja-1-300x300.jpg">
+    <link rel="stylesheet" href="/leitura-app/app.css?v=12">
+</head>
+<body>
+<header class="topo">
+    <div class="marca">
+        <a href="https://bussolateologica.com.br/"><img src="https://bussolateologica.com.br/wp-content/uploads/2026/09/logo-clara-1.png" alt="Bússola Teológica" width="72" height="72"></a>
+        <div>
+            <h1>Leitura bíblica 2027</h1>
+            <p>A Bíblia toda em um ano</p>
+        </div>
+    </div>
+    <div class="progresso" id="progresso"><span></span></div>
+</header>
+
+<main id="tela" tabindex="-1"><p class="vazio">Carregando o plano…</p></main>
+<noscript><p class="vazio">Este app precisa de JavaScript para funcionar.</p></noscript>
+
+<nav class="abas" aria-label="Seções do app">
+    <a href="#/hoje" data-aba="dia"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 5 7 4.500 3 5v13c4-.5 7 0 9 1.500 2-1.500 5-2 9-1.500V5c-4-.5-7 0-9 1.500zm0 0v13"/></svg>Hoje</a>
+    <a href="#/plano" data-aba="plano"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M9 3v4M15 3v4"/></svg>Plano</a>
+    <a href="#/sobre" data-aba="sobre"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>Sobre</a>
+</nav>
+
+
+<template id="apresentacao">
+    <section class="cartao">
+        <ol>
+            <li>Leia sempre os 3 textos de cada dia.</li>
+            <li>Marque a caixa após cada leitura.</li>
+            <li>Preferencialmente, esteja sempre adiantado quanto à data.</li>
+            <li>Peça a orientação de Deus.</li>
+        </ol>
+    </section>
+</template>
+
+<script>
+    window.LEITURA = JSON.parse('{\u0022app\u0022:\u0022\\\/leitura-biblica\u0022,\u0022plano\u0022:\u0022\\\/leitura-app\\\/plano-2027.json\u0022,\u0022sw\u0022:\u0022\\\/leitura-biblica-sw.js\u0022,\u0022instalar\u0022:\u0022\\\/leitura-biblica\\\/como-instalar\u0022,\u0022site\u0022:\u0022https:\\\/\\\/bussolateologica.com.br\u0022}');
+</script>
+<script src="/leitura-app/app.js?v=14"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+Leitura Bíblica 2027 - Bússola Teológica
+Apenas arquivos estáticos: sem banco de dados, sem cron e sem chaves.
+
+Teste local:  php -S localhost:8000 router.php  ->  http://localhost:8000
+
+PUBLICAR NO SUBDOMÍNIO
+- Crie o subdomínio e ative o HTTPS (SSL).
+- Envie para a raiz dele: .htaccess, leitura-biblica.html, como-instalar.html,
+  leitura-biblica-sw.js e a pasta leitura-app/.
+- Não é preciso enviar router.php nem LEIAME.txt.
+
+As marcações ficam guardadas só no aparelho de cada pessoa.
