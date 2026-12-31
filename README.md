@@ -1,0 +1,1 @@
+# leiturabiblica2027
